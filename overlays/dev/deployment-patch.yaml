@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-app
+spec:
+  template:
+    spec:
+      containers:
+        - name: nginx
+          volumeMounts:
+            - name: nginx-content
+              mountPath: /usr/share/nginx/html
+              readOnly: true
+          envFrom:
+          - secretRef:
+                 name: app-secret
+      volumes:
+        - name: nginx-content
+          configMap:
+            name: nginx-html

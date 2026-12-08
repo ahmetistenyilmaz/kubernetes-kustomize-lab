@@ -1,0 +1,8 @@
+
+- op: add
+  path: /spec/minReadySeconds
+  value: 10
+- op: remove
+  path: /spec/template/spec/containers/0/resources/limits/memory
+- op: remove
+  path: /spec/replicas
