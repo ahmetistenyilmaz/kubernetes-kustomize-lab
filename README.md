@@ -225,7 +225,7 @@ Real credentials, access tokens, and production secrets must not be committed to
 
 **Ahmet İştenyılmaz**
 
-Computer Programming Graduate | DevOps junıor
+Computer Programming Graduate | DevOps junior
 
 GitHub: https://github.com/ahmetistenyilmaz
 
