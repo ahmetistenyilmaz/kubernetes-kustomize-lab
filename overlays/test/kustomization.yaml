@@ -15,7 +15,7 @@ replicas:
 
 images:
   - name: nginx
-    newTag: "1.27"
+    newTag: "1.28-alpine"
 
 configMapGenerator:
   - name: nginx-html
